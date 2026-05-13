@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(.venv/Scripts/python -c \"import pygame, pymunk, numpy; print\\(f'pygame-ce {pygame.__version__}  pymunk {pymunk.__version__}  numpy {numpy.__version__}  — OK'\\)\")",
+      "Bash(.venv/Scripts/python -c \"import pygame, pymunk, numpy; print\\(f'pygame-ce {pygame.__version__}  pymunk {pymunk._version.__version__}  numpy {numpy.__version__}  OK'\\)\")",
+      "Bash(.venv/Scripts/python -c \"import pygame, pymunk, numpy; print\\('pygame-ce', pygame.__version__, ' numpy', numpy.__version__, ' pymunk OK'\\)\")",
+      "Bash(.venv/Scripts/python -c \"import simulation_field; import grid_manager; print\\('OK'\\)\")",
+      "Bash(py -c ' *)",
+      "Bash(python3)"
+    ]
+  }
+}
